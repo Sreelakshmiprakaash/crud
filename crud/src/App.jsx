@@ -10,7 +10,7 @@ import {Routes , Route} from "react-router-dom"
 import Editform from './components/Editform'
 
 function App() {
-  const [count, setCount] = useState(0)
+
 
   return (
     <>
